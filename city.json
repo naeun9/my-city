@@ -1,0 +1,71 @@
+[
+  {
+    "id": 1,
+    "name": "용산구",
+    "img_src": "https://raw.githubusercontent.com/naeun9/my-city/main/district_yongsan.png",
+    "spots": [
+      {
+        "id": 1,
+        "name": "국립중앙박물관",
+        "category": "박물관",
+        "description": "우리나라 역사와 문화 유물을 볼 수 있는 박물관",
+        "address": "서울 용산구 서빙고로 137",
+        "img_src": "https://raw.githubusercontent.com/naeun9/my-city/main/spot_museum.png"
+      },
+      {
+        "id": 2,
+        "name": "남산타워",
+        "category": "전망대",
+        "description": "남산 위에서 서울을 내려다 볼 수 있는 전망대",
+        "address": "서울 용산구 남산공원길 105",
+        "img_src": "https://raw.githubusercontent.com/naeun9/my-city/main/spot_tower.png"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "마포구",
+    "img_src": "https://raw.githubusercontent.com/naeun9/my-city/main/district_mapo.png",
+    "spots": [
+      {
+        "id": 3,
+        "name": "경의선숲길공원",
+        "category": "산책",
+        "description": "옛 철길을 공원으로 만든 산책로",
+        "address": "서울 마포구 연남동 일대",
+        "img_src": "https://raw.githubusercontent.com/naeun9/my-city/main/spot_forest.png"
+      },
+      {
+        "id": 4,
+        "name": "망원한강공원",
+        "category": "공원",
+        "description": "한강을 따라 산책하고 쉴 수 있는 공원",
+        "address": "서울 마포구 망원동 일대",
+        "img_src": "https://raw.githubusercontent.com/naeun9/my-city/main/spot_mangwon.png"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "종로구",
+    "img_src": "https://raw.githubusercontent.com/naeun9/my-city/main/district_jongno.png",
+    "spots": [
+      {
+        "id": 5,
+        "name": "경복궁",
+        "category": "궁궐",
+        "description": "조선 시대 대표 궁궐",
+        "address": "서울 종로구 사직로 161",
+        "img_src": "https://raw.githubusercontent.com/naeun9/my-city/main/spot_palace.png"
+      },
+      {
+        "id": 6,
+        "name": "익선동 한옥거리",
+        "category": "거리",
+        "description": "한옥을 살린 카페와 가게가 있는 거리",
+        "address": "서울 종로구 익선동 일대",
+        "img_src": "https://raw.githubusercontent.com/naeun9/my-city/main/spot_ikseon.png"
+      }
+    ]
+  }
+]
